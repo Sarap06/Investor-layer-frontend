@@ -1,5 +1,18 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Fundex Investor Frontend
 
+Investor dashboard UI for Fundex built with Next.js.
+
+## Features
+- Dashboard overview
+- My Investments
+- Transactions (with details drawer)
+- Broadcast system
+- Documents
+- Profile modal (bottom-left trigger)
+
+## Run locally
+npm install
+npm run dev
 ## Getting Started
 
 First, run the development server:
